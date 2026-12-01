@@ -1,6 +1,7 @@
 event mlbb x naruto shippuden; 
 mulai 2 Mei 2024, selama 45 hari, sampai 15 April 2024, mulai dari jam 15.00 WIB hari itu;
 token = voucher of flame
+eventNaruto_2mei2024_45hari
 
 [2/5] -1 Voucher (dari subscribe ke gcalendar sebelum event), -25 dm (daily disc 50%), total_habis=25 dm (total 25 crest);
 
