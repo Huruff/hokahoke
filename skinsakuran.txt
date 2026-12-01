@@ -1,0 +1,81 @@
+event mlbb x naruto shippuden; 
+mulai 2 Mei 2024, selama 45 hari, sampai 15 April 2024, mulai dari jam 15.00 WIB hari itu;
+token = voucher of flame
+
+[2/5] -1 Voucher (dari subscribe ke gcalendar sebelum event), -25 dm (daily disc 50%), total_habis=25 dm (total 25 crest);
+
+[3/5] -25 dm (daily disc 50%), total_habis=50dm; dpt emote sakura;
+
+[4/5] -25dm (daily disc 50%), total_habis=75dm; dpt 10 crest (total 35 crest)
+
+[5/5] -25dm (daily disc 50%), total_habis=100dm; dpt 10 crest (total 45 crest)
+
+[6/5] -25dm (daily disc 50%), total_habis=125dm; dpt 12 crest (total 57 crest)
+
+[7/5] -25dm (daily disc 50%), total_habis=150dm; dpt 10 crest (total 67 crest)
+
+[8/5] -25dm (daily disc 50%), total_habis=175dm; dpt 8 crest (total 75 crest)
+
+[9/5] -25dm (daily disc 50%), total_habis=200dm; dpt 12 crest (total 87 crest)
+
+[10/5] -25dm (daily disc 50%), total_habis=225dm; dpt emot kakashi (total 87 crest)
+[Evnt10_R11/5] -10 token (dari recharge fase 1) dpt emote sasuke + 105 crest (total 192 crest)
+
+[11/5] -25dm (daily disc 50%), total_habis=250dm; dpt 20 crest (total 212 crest)
+[11/5] -10 token (dari recharge fase 1) dpt emote sasuke convert 9 crest + emote kakashi convert 9 crest + 8 item lainnya crest (total 334 crest)
+
+[12/5] -25dm (daily disc 50%), total_habis=275dm; dpt 5 crest (total 339 crest) (di-spin bintang)
+[12/5] -50dm, total_habis=325dm; dpt +10 crest (total 349 crest) 
+[12/5] -50dm, total_habis=375dm; dpt +5 crest (total 354 crest) 
+[12/5] -50dm, total_habis=425dm; dpt +8 crest (total 362 crest) 
+[12/5] -10 token (1+4+4 dari recharge fase 1, 1 dari bonus draw 20 kali) dpt emote sasuke convert 9 crest 8 item lainnya +90 crest (total 461 crest)
+
+[13/5] -25dm (daily disc 50%), total_habis=450dm; dpt 8 crest (total 469 crest)
+
+[14/5] -25dm (daily disc 50%), total_habis=475dm; dpt 12 crest (total 481 crest)
+
+[15/5] -25dm (daily disc 50%), total_habis=500dm; dpt 8 crest (total 489 crest)
+
+[16/5] -25dm (daily disc 50%), total_habis=525dm; dpt 10 crest (total 499 crest)
+
+[17/5] -25dm (daily disc 50%), total_habis=550dm; dpt 10 crest (total 509 crest)
+
+[18/5] -25dm (daily disc 50%), total_habis=575dm; dpt 12 crest (total 521 crest)
+
+[19/5] -25dm (daily disc 50%), total_habis=600dm; dpt 10 crest (total 531 crest) (di-spin Zaran TC24)
+
+[20/5] -25dm (daily disc 50%), total_habis=625dm; dpt +12 crest (total 543 crest)
+
+[21/5] daily surprise, dpt +1 crest (total 544 crest)
+[21/5] -25dm (daily disc 50%), total_habis=650dm; dpt +10 crest (total 554 crest)
+
+[22/5] -25dm (daily disc 50%), total_habis=675dm; dpt +12 crest (total 566 crest)
+
+[23/5] -25dm (daily disc 50%), total_habis=700dm; dpt +8 crest (total 574 crest)
+[23/5] -10 token, misi dpt token dr recharge +1 dari login +8 dari top up 100dm && +1 token == -50 bead (event tukar), dpt +111 crest (total 685 crest)
+
+[24/5] -25dm (daily disc 50%), total_habis=700dm; dpt +8 crest (total 693 crest)
+[24/5] -10 token, +4 dari misi recharge && +6 dari exchange -300 bead (item event), dpt +100 crest (total 793 crest)
+[24/5] -90dm spin 10x, +8 token dari misi recharge 250dm, dpt cv emot sakura+9 && +90 crest (total 892 crest), 2x45dm di spin 10x total_habis=790dm; 
+
+[25/5] -25dm (daily disc 50%), total_habis=815dm; dpt +12 crest (total 904 crest)
+[25/5] -135dm spin 10x, +4 token dari misi recharge, dpt cv emot sakura+9 && cv emot kakashi+9 && efek recal && cv efek recall+90 && dpt +63 crest (total 1075 crest)total_habis=950dm
+[25/5] -1 token spin1x misi rechargespend250dm (makanya spend 135dm padahal cuma perlu 95dm), +12 crest (total 1087 crest)
+[25/5] -1 token spin1x misi rechargespend250dm, +10 crest (total 1097 crest)
+[25/5] -1 token spin1x misi rechargespend250dm, +5 crest (total 1102 crest)
+[25/5] -1 token spin1x misi rechargespend250dm, +12 crest (total 1114 crest)
+
+[26/5] -25dm (daily disc 50%), total_habis=975dm; dpt +15 crest (total 1129 crest)
+[26/5] -1 token dari buka box di inventory(lupa darimana,daily sign in event ramen ichiraku mungkin??), dpt +15  crest (total 1144 crest)
+
+[27/5] daily surprise, dpt +1 crest (total 1145 crest)
+[27/5] -25dm (daily disc 50%), total_habis=1000dm; dpt +8 crest (total 1153 crest)
+
+[28/5] -25dm (daily disc 50%), total_habis=1025dm; dpt +8 crest (total 1161 crest)
+
+[29/5] -25dm (daily disc 50%), total_habis=1050dm; dpt +15 crest (total 1176 crest)
+
+[30/5] -25dm (daily disc 50%), total_habis=1075dm; dpt +8 crest (total 1184 crest)
+[30/5] -50dm, total_habis=1125dm; dpt +8 crest (total 1192 crest)
+[30/5] -50dm, total_habis=1175dm; dpt +12 crest (total 1204 crest)
+[30/5] exchange -1200 crest = Skin Kalea "Sakura Haruno"
